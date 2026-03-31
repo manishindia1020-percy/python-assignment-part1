@@ -7,9 +7,11 @@ raw_students = [
     {"name": "karan MEHTA", "roll": "104", "marks_str": "40, 55, 38, 62, 50"},
     {"name": " Sneha pillai ", "roll": "105", "marks_str": "75, 80, 70, 68, 85"},
 ]
+# we will clean and convert the data into a better format
 
 students = []
 
+# processing each student one by one
 for s in raw_students:
     
     # fixing name formatting
@@ -60,6 +62,9 @@ for s in students:
 
 # ---------------- TASK 2 ----------------
 
+# we will work with the first student for this task.
+# you can try with others as well, just change the data below.
+
 student_name = "Ayesha Sharma"
 subjects = ["Math", "Physics", "CS", "English", "Chemistry"]
 marks = [88, 72, 95, 60, 78]
@@ -106,6 +111,7 @@ print("Lowest:", subjects[min_index], min_marks)
 # ---- while loop for new subjects ----
 
 added = 0
+# we will keep asking for new subjects and marks until user types "done"
 
 while True:
     sub = input("Enter subject (or done): ")
@@ -136,6 +142,7 @@ print("Updated average:", round(new_avg, 2))
 
 
 # ---------------- TASK 3 ----------------
+# we will work with all students for this task, using the cleaned data from Task 1.
 
 class_data = [
  ("Ayesha Sharma", [88,72,95,60,78]),
@@ -146,7 +153,7 @@ class_data = [
 ]
 
 results = []
-
+# we will calculate average and pass/fail status for each student and store in results list
 for entry in class_data:
     name = entry[0]
     marks = entry[1]
@@ -163,6 +170,7 @@ for entry in class_data:
 
 print("Name | Average | Status")
 print("-"*40)
+# printing results line by line
 
 for r in results:
     print(r[0], "|", r[1], "|", r[2])
@@ -170,6 +178,7 @@ for r in results:
 # stats
 pass_count = 0
 fail_count = 0
+# counting pass and fail
 
 for r in results:
     if r[2] == "Pass":
@@ -177,6 +186,7 @@ for r in results:
     else:
         fail_count += 1
 
+# printing stats
 print("Passed:", pass_count)
 print("Failed:", fail_count)
 
@@ -187,6 +197,7 @@ for r in results:
         top = r
 
 print("Topper:", top)
+# we can also calculate topper using max function and a key.
 
 # class average
 total_avg = 0
@@ -199,6 +210,9 @@ print("Class Average:", round(class_avg, 2))
 
 
 # ---------------- TASK 4 ----------------
+
+# we will work with the first student for this task.
+# you can try with others as well, just change the data below.
 
 essay = " python is a versatile language. it supports object oriented, functional, and procedural programming. python is widely used in data science and machine learning. "
 
